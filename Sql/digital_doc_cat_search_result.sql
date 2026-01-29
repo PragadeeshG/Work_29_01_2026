@@ -1,0 +1,16 @@
+create table if not exists digital_doc_cat_search_result(
+search_result_id bigint not null,
+search_request_id bigint null,
+total_records_found bigint null,
+records_returned bigint null,
+search_execution_time_ms bigint null,
+result_summary varchar(255) null,
+top_matched_document_code varchar(255) null,
+top_matched_document_title varchar(255) null,
+relevance_score varchar(255) null,
+generated_by varchar(255) null,
+generated_string varchar(255) null,
+cache_hit varchar(255) null,
+status varchar(255) null,
+response_time varchar(255) null,
+constraint digital_doc_cat_search_result_pk primary key(search_result_id));

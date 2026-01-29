@@ -1,0 +1,15 @@
+create table if not exists digital_doc_cat_search_request(
+search_request_id bigint not null,
+catalogue_id bigint null,
+search_query varchar(255) null,
+filter_category varchar(255) null,
+filter_document_type varchar(255) null,
+filter_language varchar(255) null,
+filter_classification_level varchar(255) null,
+sort_by varchar(255) null,
+sort_direction varchar(255) null,
+page_number bigint null,
+page_size bigint null,
+requested_string varchar(255) null,
+status varchar(255) null,
+constraint digital_doc_cat_search_request_pk primary key(search_request_id));
